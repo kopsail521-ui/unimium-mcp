@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.unimium/mcp",
+  "title": "Unimium MCP",
+  "description": "Remote MCP server for batch AI image and video generation (1-12 tasks), image upscaling/background removal, video watermark/subtitle removal, and local media uploads with OAuth 2.1 (no API key).",
+  "websiteUrl": "https://unimium.com/mcp",
+  "repository": {
+    "url": "https://github.com/kopsail521-ui/unimium-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.unimium.com/mcp"
+    }
+  ]
+}
